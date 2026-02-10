@@ -4,21 +4,23 @@ import CssBaseline from "@mui/material/CssBaseline"
 const theme = createTheme({
     palette: {
         primary: {
-            main: "#80A1BA",
+            main: "#1E3A8A",   // Deep Indigo / Navy
+            contrastText: "#ffffff",
         },
         secondary: {
-            main: "#91C4C3",
+            main: "#0F766E",   // Dark Teal
+            contrastText: "#ffffff",
         },
         success: {
-            main: "#B4DEBD",
+            main: "#15803D",   // Rich Green
         },
         background: {
-            default: "#FFF7DD",
-            paper: "#FFF7DD",
+            default: "#ffffff", // body
+            paper: "#ffffff",   // cards
         },
         text: {
-            primary: "#1f2933",
-            secondary: "#4b5563",
+            primary: "#111827",   // almost black (not harsh)
+            secondary: "#4B5563", // muted gray
         },
     },
 
@@ -104,6 +106,19 @@ const theme = createTheme({
                 root: {
                     borderRadius: 10,
                     padding: "10px 20px",
+                    fontWeight: 600,
+                },
+                containedPrimary: {
+                    backgroundColor: "#1E3A8A",
+                    "&:hover": {
+                        backgroundColor: "#172554",
+                    },
+                },
+                containedSecondary: {
+                    backgroundColor: "#0F766E",
+                    "&:hover": {
+                        backgroundColor: "#115E59",
+                    },
                 },
             },
         },
